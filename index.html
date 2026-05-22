@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auchterlonies of St Andrews &middot; Golf Shop on Golf Place Since 1895</title>
+<meta name="description" content="Auchterlonies of St Andrews. One of the oldest golf shops in St Andrews, founded 1895 by Open Champion Willie Auchterlonie, family-run today by the Millar family. Custom fitting, clubs, apparel and heritage on Golf Place.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportingGoodsStore",
+  "name": "Auchterlonies of St Andrews",
+  "description": "Heritage golf retailer and custom fitting shop on Golf Place, St Andrews. Founded 1895 by Open Champion Willie Auchterlonie, family-run today by the Millar family.",
+  "url": "https://auchterloniesofstandrews.com/",
+  "telephone": "+44 1334 473253",
+  "foundingDate": "1895",
+  "founder": { "@type": "Person", "name": "Willie Auchterlonie", "description": "1893 Open Champion" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Golf Place",
+    "addressLocality": "St Andrews",
+    "addressRegion": "Fife",
+    "postalCode": "KY16",
+    "addressCountry": "GB"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "16:00" }
+  ],
+  "brand": ["Titleist","Callaway","TaylorMade","Ping","FootJoy","Galvin Green","Glenmuir","Under Armour","adidas","Puma"]
+}
+</script>
+<style>
+:root{
+  --navy:#0d2240;
+  --navy-deep:#081729;
+  --gold:#b08d3a;
+  --gold-soft:#c9a85a;
+  --gold-light:#d8bd78;
+  --ink:#16202e;
+  --paper:#faf7f1;
+  --paper-2:#f1ece0;
+  --line:#e3dccb;
+  --muted:#5a6573;
+  --white:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.sans{font-family:'Helvetica Neue',Arial,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom:3px solid var(--gold)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;flex-direction:column;line-height:1}
+.brand .name{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:.18em;font-size:1.05rem;color:#fff;text-transform:uppercase}
+.brand .sub{font-size:.62rem;letter-spacing:.42em;color:var(--gold-light);text-transform:uppercase;margin-top:5px}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:#e8edf4;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--gold-light)}
+.nav-cta{background:var(--gold);color:var(--navy-deep)!important;padding:11px 20px;border-radius:2px;font-weight:700}
+.nav-cta:hover{background:var(--gold-light);color:var(--navy-deep)!important}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.burger span{width:26px;height:2px;background:#fff}
+
+/* HERO */
+.hero{position:relative;background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(176,141,58,.22),transparent 55%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:84px 0 92px;position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-light);margin-bottom:22px}
+.eyebrow .rule{width:38px;height:1px;background:var(--gold)}
+.hero h1{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:3.25rem;line-height:1.08;letter-spacing:-.01em;margin-bottom:22px}
+.hero h1 b{font-weight:700;color:var(--gold-light)}
+.hero p{font-size:1.12rem;color:#cdd6e2;max-width:30em;margin-bottom:30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:.86rem;letter-spacing:.05em;text-transform:uppercase;padding:14px 26px;border-radius:2px;cursor:pointer;transition:all .2s;border:2px solid transparent}
+.btn-gold{background:var(--gold);color:var(--navy-deep)}
+.btn-gold:hover{background:var(--gold-light)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light)}
+.hero-figure{position:relative}
+.hero-figure .frame{aspect-ratio:4/3;border:1px solid rgba(216,189,120,.4);border-radius:3px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.hero-figure .frame img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-badge{position:absolute;bottom:-26px;left:-26px;background:var(--gold);color:var(--navy-deep);width:128px;height:128px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.hero-badge .num{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:800;font-size:2rem;line-height:1}
+.hero-badge .lbl{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px}
+
+/* TRUST STRIP */
+.trust{background:var(--navy-deep);border-top:1px solid rgba(255,255,255,.06)}
+.trust-inner{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 46px;padding:22px 0}
+.trust span{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:#9fb0c4}
+.trust span b{color:var(--gold-light);font-weight:700}
+
+/* SECTION HEADERS */
+.section{padding:86px 0}
+.section.alt{background:var(--paper-2)}
+.s-head{text-align:center;max-width:42em;margin:0 auto 54px}
+.s-eyebrow{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.s-head h2{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:2.4rem;color:var(--navy);line-height:1.12;margin-bottom:16px}
+.s-head h2 b{font-weight:700}
+.s-head p{color:var(--muted);font-size:1.05rem}
+
+/* CATEGORY GRID */
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:3px;padding:34px 28px;transition:all .25s;position:relative;overflow:hidden}
+.cat::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--gold);transform:scaleY(0);transform-origin:top;transition:transform .25s}
+.cat:hover{box-shadow:0 18px 38px rgba(13,34,64,.1);transform:translateY(-3px)}
+.cat:hover::before{transform:scaleY(1)}
+.cat .ico{width:56px;height:56px;margin-bottom:18px}
+.cat h3{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:1.18rem;color:var(--navy);margin-bottom:9px}
+.cat p{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+.cat .tags{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.78rem;color:var(--gold);letter-spacing:.04em}
+
+/* FITTING */
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.fit-figure{aspect-ratio:3/4;border-radius:3px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 50px rgba(13,34,64,.14)}
+.fit-figure img{width:100%;height:100%;object-fit:cover;object-position:center}
+.fit-copy h2{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:2.3rem;color:var(--navy);line-height:1.14;margin-bottom:18px}
+.fit-copy h2 b{font-weight:700}
+.fit-copy>p{color:var(--muted);font-size:1.05rem;margin-bottom:26px}
+.fit-list{list-style:none;display:grid;gap:16px;margin-bottom:30px}
+.fit-list li{display:flex;gap:14px;align-items:flex-start}
+.fit-list .tick{flex:0 0 26px;width:26px;height:26px;margin-top:2px}
+.fit-list .t b{font-family:'Helvetica Neue',Arial,sans-serif;color:var(--navy);display:block;font-size:1rem}
+.fit-list .t span{color:var(--muted);font-size:.92rem}
+
+/* HERITAGE */
+.heritage{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.heritage::before{content:"";position:absolute;top:-80px;right:-60px;width:360px;height:360px;border-radius:50%;border:1px solid rgba(216,189,120,.16)}
+.heritage::after{content:"";position:absolute;bottom:-120px;left:-80px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(216,189,120,.1)}
+.her-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;position:relative;z-index:2}
+.her-crest{display:flex;justify-content:center}
+.her-crest svg{width:230px;height:230px}
+.her-copy .s-eyebrow{color:var(--gold-light)}
+.her-copy h2{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:2.45rem;line-height:1.14;margin-bottom:20px}
+.her-copy h2 b{font-weight:700;color:var(--gold-light)}
+.her-copy p{color:#c6d0dd;font-size:1.05rem;margin-bottom:16px}
+.her-copy p b{color:#fff}
+.timeline{display:flex;gap:0;margin-top:34px;border-top:1px solid rgba(255,255,255,.14);padding-top:28px}
+.tl{flex:1;text-align:center;padding:0 8px;border-right:1px solid rgba(255,255,255,.1)}
+.tl:last-child{border-right:0}
+.tl .yr{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:800;font-size:1.5rem;color:var(--gold-light)}
+.tl .ev{font-size:.8rem;color:#aebccc;margin-top:6px;font-family:'Helvetica Neue',Arial,sans-serif;letter-spacing:.02em}
+
+/* BRANDS */
+.brand-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.brand-cell{background:#fff;border:1px solid var(--line);border-radius:3px;height:88px;display:flex;align-items:center;justify-content:center;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;letter-spacing:.04em;color:var(--navy);font-size:1rem;transition:all .2s}
+.brand-cell:hover{border-color:var(--gold);color:var(--gold)}
+
+/* CONTACT */
+.contact{background:var(--paper-2)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.c-info h2{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:2.2rem;color:var(--navy);margin-bottom:10px}
+.c-info h2 b{font-weight:700}
+.c-info>p{color:var(--muted);margin-bottom:28px}
+.c-rows{display:grid;gap:20px}
+.c-row{display:flex;gap:16px;align-items:flex-start}
+.c-row .ci{flex:0 0 40px;width:40px;height:40px}
+.c-row .lbl{font-family:'Helvetica Neue',Arial,sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+.c-row .val{color:var(--ink);font-size:1.02rem}
+.c-row .val small{display:block;color:var(--muted);font-size:.88rem;font-family:'Helvetica Neue',Arial,sans-serif}
+.form{background:#fff;border:1px solid var(--line);border-radius:4px;padding:34px}
+.form h3{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:var(--navy);font-size:1.25rem;margin-bottom:6px}
+.form .fnote{color:var(--muted);font-size:.88rem;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:2px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.95rem;background:var(--paper);color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+.form .btn-gold{width:100%;justify-content:center}
+
+/* FOOTER */
+.foot{background:var(--navy-deep);color:#9fb0c4;padding:54px 0 30px;font-family:'Helvetica Neue',Arial,sans-serif}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot .name{color:#fff;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+.foot p{font-size:.88rem;line-height:1.7}
+.foot h4{color:var(--gold-light);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.foot ul{list-style:none;display:grid;gap:8px}
+.foot ul a{font-size:.88rem;color:#9fb0c4}
+.foot ul a:hover{color:var(--gold-light)}
+.foot-legal{padding-top:24px;font-size:.76rem;line-height:1.7;color:#74849a}
+.foot-legal a{color:var(--gold-light)}
+.disclaim{background:rgba(176,141,58,.1);border:1px solid rgba(176,141,58,.3);border-radius:3px;padding:12px 16px;margin-top:18px;font-size:.78rem;color:#c6d0dd}
+
+@media(max-width:900px){
+  .nav-links{display:none}
+  .burger{display:flex}
+  .hero-grid,.fit-grid,.her-grid,.c-grid{grid-template-columns:1fr}
+  .hero h1{font-size:2.4rem}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .brand-grid{grid-template-columns:repeat(3,1fr)}
+  .foot-top{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .timeline{flex-wrap:wrap;gap:18px 0}
+  .tl{flex:0 0 50%;border-right:0}
+}
+@media(max-width:560px){
+  .cat-grid,.brand-grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:2rem}
+  .trust-inner{gap:10px 24px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">
+      <span class="name">Auchterlonies</span>
+      <span class="sub">St Andrews &middot; Est. 1895</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#fitting">Custom Fitting</a>
+      <a href="#heritage">Heritage</a>
+      <a href="#brands">Brands</a>
+      <a href="#contact" class="nav-cta">Book a Fitting</a>
+    </nav>
+    <div class="burger" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="rule"></span> One of the Oldest Golf Shops in St Andrews</span>
+      <h1>130 years of golf on <b>Golf Place.</b></h1>
+      <p>Founded in 1895 by Willie Auchterlonie, the 1893 Open Champion. Family-run today by the Millar family, who carry the Auchterlonie name and clubmaking legacy forward in the home of golf.</p>
+      <div class="hero-actions">
+        <a href="#fitting" class="btn btn-gold">Book a Custom Fitting</a>
+        <a href="#shop" class="btn btn-ghost">Explore the Shop</a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <div class="frame">
+        <img src="https://cdn.shopify.com/s/files/1/0533/0563/9098/files/ES-GOLF-STORES-AST.jpg?v=1632502521" alt="Auchterlonies of St Andrews storefront on Golf Place">
+      </div>
+      <div class="hero-badge">
+        <span class="num">130</span>
+        <span class="lbl">Years on<br>Golf Place</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="wrap trust-inner">
+    <span><b>Est. 1895</b> &middot; Willie Auchterlonie, 1893 Open Champion</span>
+    <span>Authorised <b>Titleist</b> Retailer</span>
+    <span>Professional <b>Custom Fitting</b></span>
+    <span>On-site <b>Golf Workshop</b></span>
+  </div>
+</div>
+
+<!-- SHOP CATEGORIES -->
+<section class="section" id="shop">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-eyebrow">The Shop</div>
+      <h2>Everything for your game, <b>fitted in the home of golf.</b></h2>
+      <p>From tour-level clubs to the Old Course Collection, our floor carries the finest brands in golf, chosen and looked after by people who have served St Andrews golfers for generations.</p>
+    </div>
+    <div class="cat-grid">
+
+      <div class="cat">
+        <svg class="ico" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="13" y="6" width="6" height="40" rx="3" transform="rotate(-18 13 6)" fill="#0d2240"/>
+          <path d="M9 44 C9 51 14 56 22 56 L40 56 C48 56 53 51 53 44 L53 40 L9 40 Z" fill="#b08d3a"/>
+          <rect x="15" y="40" width="34" height="5" fill="#0d2240" opacity="0.85"/>
+          <circle cx="20" cy="49" r="2" fill="#0d2240"/><circle cx="28" cy="49" r="2" fill="#0d2240"/><circle cx="36" cy="49" r="2" fill="#0d2240"/>
+        </svg>
+        <h3>Clubs</h3>
+        <p>Drivers, fairways, hybrids, irons, wedges and putters, plus package sets for men, ladies and juniors.</p>
+        <div class="tags">Drivers &middot; Irons &middot; Wedges &middot; Putters</div>
+      </div>
+
+      <div class="cat">
+        <svg class="ico" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="32" cy="32" r="22" fill="#f1ece0" stroke="#0d2240" stroke-width="2.5"/>
+          <circle cx="32" cy="32" r="22" fill="#b08d3a" opacity="0.12"/>
+          <g fill="#0d2240" opacity="0.5">
+            <circle cx="32" cy="20" r="2"/><circle cx="24" cy="26" r="2"/><circle cx="40" cy="26" r="2"/>
+            <circle cx="32" cy="32" r="2"/><circle cx="24" cy="38" r="2"/><circle cx="40" cy="38" r="2"/><circle cx="32" cy="44" r="2"/>
+          </g>
+        </svg>
+        <h3>Balls</h3>
+        <p>Tour, distance and practice balls, personalised dozens, and a deep lake-ball value range.</p>
+        <div class="tags">Tour &middot; Distance &middot; Personalised</div>
+      </div>
+
+      <div class="cat">
+        <svg class="ico" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 10 L20 16 L12 20 L16 28 L16 54 L48 54 L48 28 L52 20 L44 16 L40 10 C40 14 36 16 32 16 C28 16 24 14 24 10 Z" fill="#b08d3a"/>
+          <path d="M24 10 L20 16 L12 20 L16 28 L18 27 L18 22 L26 18 Z" fill="#0d2240" opacity="0.85"/>
+          <path d="M40 10 L44 16 L52 20 L48 28 L46 27 L46 22 L38 18 Z" fill="#0d2240" opacity="0.85"/>
+        </svg>
+        <h3>Menswear &amp; Ladieswear</h3>
+        <p>Shirts, sweaters, waterproofs and the Old Course Collection from Galvin Green, Glenmuir and more.</p>
+        <div class="tags">Apparel &middot; Waterproofs &middot; Old Course</div>
+      </div>
+
+      <div class="cat">
+        <svg class="ico" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 30 C14 22 20 16 28 16 L34 16 C42 16 48 22 48 30 L48 32 L14 32 Z" fill="#0d2240"/>
+          <path d="M10 32 L54 32 L54 38 C54 40 52 42 50 42 L14 42 C12 42 10 40 10 38 Z" fill="#b08d3a"/>
+          <path d="M22 42 L22 50 L30 50 L30 42 Z" fill="#0d2240"/>
+          <ellipse cx="40" cy="48" rx="9" ry="4" fill="#0d2240"/>
+        </svg>
+        <h3>Shoes</h3>
+        <p>Spiked and spikeless footwear from FootJoy, adidas, Puma, Under Armour and Skechers.</p>
+        <div class="tags">Spiked &middot; Spikeless &middot; Boots</div>
+      </div>
+
+      <div class="cat">
+        <svg class="ico" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="18" y="20" width="22" height="38" rx="6" fill="#0d2240"/>
+          <rect x="22" y="14" width="14" height="10" rx="5" fill="#b08d3a"/>
+          <rect x="40" y="26" width="8" height="22" rx="4" fill="#b08d3a"/>
+          <rect x="22" y="26" width="14" height="4" rx="2" fill="#d8bd78"/>
+          <circle cx="29" cy="48" r="3" fill="#d8bd78"/>
+        </svg>
+        <h3>Bags &amp; Trolleys</h3>
+        <p>Stand, cart and tour bags, travel covers, plus push, pull and electric trolleys from Motocaddy and PowaKaddy.</p>
+        <div class="tags">Stand &middot; Cart &middot; Electric Trolleys</div>
+      </div>
+
+      <div class="cat">
+        <svg class="ico" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="12" y="26" width="40" height="28" rx="2" fill="#0d2240"/>
+          <rect x="10" y="20" width="44" height="9" rx="2" fill="#b08d3a"/>
+          <rect x="29" y="20" width="6" height="34" fill="#d8bd78"/>
+          <path d="M32 20 C32 12 26 10 24 13 C22 16 27 20 32 20 Z" fill="#b08d3a"/>
+          <path d="M32 20 C32 12 38 10 40 13 C42 16 37 20 32 20 Z" fill="#b08d3a"/>
+        </svg>
+        <h3>Accessories &amp; Gifts</h3>
+        <p>Gloves, rangefinders, towels, headcovers, umbrellas and St Andrews gifts for every golfer on your list.</p>
+        <div class="tags">Rangefinders &middot; Gloves &middot; Gifts</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOM FITTING -->
+<section class="section alt" id="fitting">
+  <div class="wrap fit-grid">
+    <div class="fit-figure">
+      <img src="https://cdn.shopify.com/s/files/1/0533/0563/9098/files/ES-GOLF-STORES-AST.jpg?v=1632502521" alt="Custom fitting at Auchterlonies of St Andrews">
+    </div>
+    <div class="fit-copy">
+      <div class="s-eyebrow">Custom Fitting &amp; Workshop</div>
+      <h2>Clubs built for <b>your swing,</b> by hand.</h2>
+      <p>Book a professional custom fit with Adam and our fitting team. We match head, shaft, length, lie and grip to the way you actually play, then build and adjust in our on-site workshop, true to the clubmaking heritage this shop was founded on.</p>
+      <ul class="fit-list">
+        <li>
+          <svg class="tick" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14" cy="14" r="13" fill="#b08d3a"/><path d="M8 14.5 L12.5 19 L20 10" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="t"><b>Professional fitting sessions</b><span>Driver through wedge and putter, fitted across the leading brands we stock.</span></div>
+        </li>
+        <li>
+          <svg class="tick" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14" cy="14" r="13" fill="#b08d3a"/><path d="M8 14.5 L12.5 19 L20 10" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="t"><b>On-site golf workshop</b><span>Loft and lie adjustment, re-gripping, shaft installation, lengthen or shorten, ferrule and re-epoxy work.</span></div>
+        </li>
+        <li>
+          <svg class="tick" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14" cy="14" r="13" fill="#b08d3a"/><path d="M8 14.5 L12.5 19 L20 10" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="t"><b>Club rental &amp; repairs</b><span>Rental sets for your round and repair work for the clubs you already love.</span></div>
+        </li>
+      </ul>
+      <a href="#contact" class="btn btn-gold">Book Your Fitting</a>
+    </div>
+  </div>
+</section>
+
+<!-- HERITAGE -->
+<section class="section heritage" id="heritage">
+  <div class="wrap her-grid">
+    <div class="her-crest">
+      <svg viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M110 14 L196 44 L196 110 C196 162 158 196 110 208 C62 196 24 162 24 110 L24 44 Z" fill="#0d2240" stroke="#b08d3a" stroke-width="3"/>
+        <path d="M110 24 L186 51 L186 110 C186 156 152 187 110 198 C68 187 34 156 34 110 L34 51 Z" fill="none" stroke="#d8bd78" stroke-width="1.5" opacity="0.6"/>
+        <rect x="100" y="48" width="6" height="64" rx="3" transform="rotate(-16 100 48)" fill="#d8bd78"/>
+        <path d="M86 108 C86 116 92 122 102 122 L122 122 C132 122 138 116 138 108 L138 104 L86 104 Z" fill="#b08d3a"/>
+        <circle cx="135" cy="62" r="8" fill="#faf7f1"/>
+        <text x="110" y="156" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="2" fill="#d8bd78">EST. 1895</text>
+        <text x="110" y="178" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="9" letter-spacing="3" fill="#9fb0c4">GOLF PLACE</text>
+      </svg>
+    </div>
+    <div class="her-copy">
+      <div class="s-eyebrow">Our Heritage</div>
+      <h2>Founded by an Open Champion. <b>Family-run ever since.</b></h2>
+      <p>In 1895, <b>Willie Auchterlonie</b>, who won the 1893 Open Championship at Prestwick, opened a golf shop on Golf Place in St Andrews. His clubmaking became part of the fabric of the home of golf.</p>
+      <p>Today the shop is a family-run business, owned and operated by the <b>Millar family</b>, who carry the Auchterlonie name and 130-year legacy forward. The craft is the same: serving golfers who walk off the Old Course and through our door, just as they have for generations.</p>
+      <div class="timeline">
+        <div class="tl"><div class="yr">1893</div><div class="ev">Willie wins The Open</div></div>
+        <div class="tl"><div class="yr">1895</div><div class="ev">Shop opens on Golf Place</div></div>
+        <div class="tl"><div class="yr">130</div><div class="ev">Years of clubmaking</div></div>
+        <div class="tl"><div class="yr">Today</div><div class="ev">Millar family stewardship</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section class="section" id="brands">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-eyebrow">Authorised Stockist</div>
+      <h2>The finest <b>brands in golf,</b> under one roof.</h2>
+      <p>An authorised stockist of the leading names in equipment, apparel and footwear, with fitting and workshop support behind every purchase.</p>
+    </div>
+    <div class="brand-grid">
+      <div class="brand-cell">Titleist</div>
+      <div class="brand-cell">Callaway</div>
+      <div class="brand-cell">TaylorMade</div>
+      <div class="brand-cell">Ping</div>
+      <div class="brand-cell">FootJoy</div>
+      <div class="brand-cell">Galvin Green</div>
+      <div class="brand-cell">Glenmuir</div>
+      <div class="brand-cell">Under Armour</div>
+      <div class="brand-cell">adidas</div>
+      <div class="brand-cell">Puma</div>
+      <div class="brand-cell">Motocaddy</div>
+      <div class="brand-cell">PowaKaddy</div>
+      <div class="brand-cell">Bushnell</div>
+      <div class="brand-cell">Sunderland</div>
+      <div class="brand-cell">Skechers</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap c-grid">
+    <div class="c-info">
+      <h2>Visit us on <b>Golf Place.</b></h2>
+      <p>Steps from the 18th green of the Old Course. Call ahead to book a fitting, or come in and talk to the team.</p>
+      <div class="c-rows">
+        <div class="c-row">
+          <svg class="ci" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 4 C12 4 6 10 6 18 C6 28 20 36 20 36 C20 36 34 28 34 18 C34 10 28 4 20 4 Z" fill="#0d2240"/><circle cx="20" cy="18" r="6" fill="#b08d3a"/></svg>
+          <div><div class="lbl">Find Us</div><div class="val">Golf Place, St Andrews<small>Fife, KY16, Scotland</small></div></div>
+        </div>
+        <div class="c-row">
+          <svg class="ci" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 6 L17 6 L20 15 L15 19 C17 24 21 28 26 30 L30 25 L39 28 L39 35 C39 37 37 39 35 39 C19 39 6 26 6 10 C6 8 8 6 10 6 Z" fill="#b08d3a"/></svg>
+          <div><div class="lbl">Call</div><div class="val">+44 (0)1334 473253</div></div>
+        </div>
+        <div class="c-row">
+          <svg class="ci" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="9" width="30" height="22" rx="3" fill="#0d2240"/><path d="M6 11 L20 22 L34 11" stroke="#b08d3a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><div class="lbl">Custom Fitting</div><div class="val">adam@auchterlonies.com</div></div>
+        </div>
+        <div class="c-row">
+          <svg class="ci" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="15" fill="#0d2240"/><path d="M20 11 L20 20 L27 24" stroke="#b08d3a" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>
+          <div><div class="lbl">Opening Hours</div><div class="val">Mon to Fri 9:00 to 17:00<small>Sat 8:30 to 17:00 &middot; Sun 11:00 to 16:00</small></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="form">
+      <h3>Book a Custom Fitting</h3>
+      <p class="fnote">Tell us a little about your game and we will be in touch to arrange a session.</p>
+      <div class="field"><label>Name</label><input type="text" placeholder="Your name"></div>
+      <div class="field"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+      <div class="field"><label>Phone</label><input type="tel" placeholder="Best number to reach you"></div>
+      <div class="field"><label>What would you like fitted?</label>
+        <select><option>Full bag fitting</option><option>Driver / woods</option><option>Irons</option><option>Wedges</option><option>Putter</option><option>Repairs &amp; adjustments</option></select>
+      </div>
+      <div class="field"><label>Message</label><textarea rows="3" placeholder="Tell us about your game"></textarea></div>
+      <button class="btn btn-gold" type="button">Request a Fitting</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="name">Auchterlonies of St Andrews</div>
+        <p>One of the oldest golf shops in St Andrews. Founded 1895 by Willie Auchterlonie, the 1893 Open Champion. Family-run today by the Millar family, on Golf Place in the home of golf.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop">Clubs &amp; Balls</a></li>
+          <li><a href="#shop">Menswear &amp; Ladieswear</a></li>
+          <li><a href="#shop">Shoes &amp; Bags</a></li>
+          <li><a href="#brands">Brands</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="#contact">Golf Place, St Andrews</a></li>
+          <li><a href="#fitting">Custom Fitting</a></li>
+          <li><a href="#heritage">Our Heritage</a></li>
+          <li><a href="#contact">+44 (0)1334 473253</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p>Advertising on this site follows the ASA CAP Code. All sales are subject to the Consumer Rights Act 2015. Custom-fitted clubs are built in line with the R&amp;A Rules of Golf. Auchterlonies of St Andrews, registered in Scotland.</p>
+      <div class="disclaim">This is a demo concept created to show a design direction for Auchterlonies of St Andrews. It is not the live website. Concept by <a href="https://andrei170.github.io/ag1/#services">AG Consulting</a>.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelector('.burger').addEventListener('click',function(){
+  var l=document.querySelector('.nav-links');
+  l.style.display = (l.style.display==='flex')?'none':'flex';
+  l.style.flexDirection='column';l.style.position='absolute';l.style.top='74px';l.style.right='0';
+  l.style.background='#0d2240';l.style.padding='18px 24px';l.style.gap='16px';l.style.width='100%';
+});
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(){var l=document.querySelector('.nav-links');if(window.innerWidth<=900)l.style.display='none';});
+});
+</script>
+</body>
+</html>
